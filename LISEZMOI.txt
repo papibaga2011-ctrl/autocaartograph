@@ -1,0 +1,14 @@
+COMPILER (au choix)
+A) Sur ton PC : installer Java 25 et Gradle 9.6.1, puis "gradle build" dans ce dossier.
+B) Sans rien installer : envoyer le contenu du dossier (y compris .github) dans un depot GitHub,
+   onglet Actions, attendre la fin, telecharger "autocarto".
+Le mod est dans build/libs/.
+
+INSTALLER (client seulement)
+Fabric Loader 0.19.5 + Baritone (version Fabric pour 26.3) + autocarto-1.0.0.jar dans le dossier mods.
+
+UTILISER
+1. Mettre des cartes vierges en main secondaire.
+2. Taper #explore dans le chat.
+3. Retirer la carte de la main secondaire pour arreter le mod.
+Zones memorisees dans config/autocarto.properties (a effacer pour repartir de zero).
